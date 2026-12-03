@@ -1,0 +1,9 @@
+{
+  "name": "dark-pattern-audit-capture",
+  "private": true,
+  "type": "module",
+  "description": "Evidence helper for the dark-pattern-audit skill: screenshots, visible text and a pre-consent network/cookie log.",
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
